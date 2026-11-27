@@ -115,7 +115,7 @@ function Exam() {
       <div className="page">
         <div className="page-head">
           <h1>시험 대비</h1>
-          <p className="muted">중학교 1학년 2학기 기말고사를 미리 연습해 보세요.</p>
+          <p className="muted">5~12과 범위로 시험 문제를 미리 연습해 보세요.</p>
         </div>
 
         <div className="exam-ready">

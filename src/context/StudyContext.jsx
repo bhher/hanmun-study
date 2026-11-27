@@ -52,7 +52,7 @@ export function StudyProvider({ children }) {
   }
 
   // ---------- 암기 완료 / 즐겨찾기 ----------
-  // label : 기록에 남길 이름 (예: '學(배울 학)')
+  // label : 기록에 남길 이름 (예: '問(물을 문)')
   function toggleHanja(id, label) {
     if (!memorizedHanja.includes(id)) addActivity('hanja', `한자 ${label} 암기 완료`);
     setMemorizedHanja(toggleInList(memorizedHanja, id));

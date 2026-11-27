@@ -13,7 +13,7 @@ export const CIRCLED_NUMBERS = ['①', '②', '③', '④', '⑤'];
  * 입력한 글자를 비교하기 좋게 다듬기
  *  - 글자 모양을 통일(normalize), 영어는 소문자로
  *  - 공백(스페이스, 탭, 전각 공백)과 문장 부호(. , ! ? ~ · 따옴표 괄호 등) 제거
- *  예) ' 溫故 知新. ' → '溫故知新'
+ *  예) ' 馬耳 東風. ' → '馬耳東風'
  */
 export function normalizeAnswer(text) {
   return String(text ?? '')
